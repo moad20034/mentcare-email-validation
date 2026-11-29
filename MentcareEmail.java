@@ -43,7 +43,7 @@ public class MentcareEmailValidatorTest {
 
 class MentcareEmailValidator {
 
-    // Simple email format check for the Mentcare assignment.
+  
     private static final Pattern EMAIL_PATTERN = Pattern.compile(
         "^[A-Za-z0-9_+%-]+(?:\\.[A-Za-z0-9_+%-]+)*@[A-Za-z0-9-]+(?:\\.[A-Za-z0-9-]+)*\\.[A-Za-z]{2,}$"
     );
